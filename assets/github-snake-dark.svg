@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-label="Contribution Snake">
+  <rect x="8" y="8" width="864" height="104" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="440" y="65" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">Contribution snake refreshing via GitHub Actions…</text>
+</svg>

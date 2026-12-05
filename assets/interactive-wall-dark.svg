@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-label="Interactive Guestbook and Reactions">
+  <defs>
+    <style>
+      text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+    </style>
+  </defs>
+  <rect x="8" y="8" width="864" height="274" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M 8 22 Q 8 8 22 8 L 858 8 Q 872 8 872 22 L 872 46 L 8 46 Z" fill="#161b22"/>
+  <line x1="8" y1="46" x2="872" y2="46" stroke="#30363d" stroke-width="1"/>
+
+  <text x="24" y="31" fill="#3fb950" font-size="12" font-weight="700">$</text>
+  <text x="40" y="31" fill="#e6edf3" font-size="12" font-weight="600">tail -f /var/log/guestbook.log</text>
+  <rect x="698" y="15" width="158" height="22" rx="11" fill="#1f3a5f" stroke="#58a6ff" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="777" y="30" fill="#58a6ff" font-size="10.5" font-weight="700" text-anchor="middle">ISSUE-OPS LIVE</text>
+
+  <text x="24" y="72" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="0.6">REACTION TELEMETRY</text>
+  <rect x="24" y="86" width="286" height="46" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="38" y="108" fill="#e6edf3" font-size="11.5" font-weight="700">BOOST STACK</text><text x="296" y="108" fill="#58a6ff" font-size="12.5" font-weight="700" text-anchor="end">1</text><rect x="38" y="118" width="258" height="4" rx="2" fill="#21262d"/><rect x="38" y="118" width="258.0" height="4" rx="2" fill="#58a6ff"/><rect x="24" y="140" width="286" height="46" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="38" y="162" fill="#e6edf3" font-size="11.5" font-weight="700">CLEAN CODE</text><text x="296" y="162" fill="#d29922" font-size="12.5" font-weight="700" text-anchor="end">1</text><rect x="38" y="172" width="258" height="4" rx="2" fill="#21262d"/><rect x="38" y="172" width="258.0" height="4" rx="2" fill="#d29922"/><rect x="24" y="194" width="286" height="46" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="38" y="216" fill="#e6edf3" font-size="11.5" font-weight="700">BACKEND PRO</text><text x="296" y="216" fill="#3fb950" font-size="12.5" font-weight="700" text-anchor="end">1</text><rect x="38" y="226" width="258" height="4" rx="2" fill="#21262d"/><rect x="38" y="226" width="258.0" height="4" rx="2" fill="#3fb950"/>
+  <text x="24" y="266" fill="#6e7681" font-size="10.5">Last boost: @Umarofff0303</text>
+
+  <text x="330" y="72" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="0.6">GUESTBOOK STREAM</text>
+  <text x="856" y="72" fill="#6e7681" font-size="10.5" text-anchor="end">Total pings: 1</text>
+  <rect x="330" y="86" width="526" height="36" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="344" y="108" font-size="11"><tspan fill="#6e7681">[12-05]</tspan> <tspan fill="#58a6ff" font-weight="700">@Umarofff0303:</tspan> <tspan fill="#e6edf3">Terminal online. Leave a ping or chal…</tspan></text><rect x="330" y="130" width="526" height="36" rx="6" fill="#161b22" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/><text x="344" y="152" fill="#6e7681" font-size="11">[slot open] — click "Leave Guestbook Ping" below to post</text><rect x="330" y="174" width="526" height="36" rx="6" fill="#161b22" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/><text x="344" y="196" fill="#6e7681" font-size="11">[slot open] — click "Leave Guestbook Ping" below to post</text><rect x="330" y="218" width="526" height="36" rx="6" fill="#161b22" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/><text x="344" y="240" fill="#6e7681" font-size="11">[slot open] — click "Leave Guestbook Ping" below to post</text>
+  <text x="330" y="266" fill="#6e7681" font-size="10.5">1-click Issue-Ops · Auto-verified &amp; closed by GitHub Actions</text>
+</svg>

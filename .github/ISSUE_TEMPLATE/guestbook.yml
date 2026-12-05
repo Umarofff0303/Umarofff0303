@@ -1,0 +1,17 @@
+name: Leave a Guestbook Ping
+description: Post a short note to Umarov's live GitHub profile guestbook wall
+title: "guest: "
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leave a quick hello, feedback, or tech stack ping — GitHub Actions will append it to the live SVG feed on the profile page and close this issue automatically!
+  - type: input
+    id: message
+    attributes:
+      label: Message
+      description: Up to 80 characters (plain text)
+      placeholder: Great backend architecture on AvtoPoisk!
+    validations:
+      required: true

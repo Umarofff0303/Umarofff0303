@@ -1,0 +1,29 @@
+{
+  "reactions": {
+    "boost": 1,
+    "fire": 1,
+    "backend": 1
+  },
+  "last_reactor": "Umarofff0303",
+  "guestbook": [
+    {
+      "user": "Umarofff0303",
+      "date": "2026-12-05",
+      "message": "Terminal online. Leave a ping or challenge the bot below!"
+    }
+  ],
+  "total_pings": 1,
+  "game": {
+    "board": ["", "", "", "", "", "", "", "", ""],
+    "status": "active",
+    "winner": null,
+    "win_line": [],
+    "last_move": "Waiting for first visitor move (X)",
+    "scores": {
+      "visitors": 0,
+      "draws": 0,
+      "bot": 0
+    },
+    "rounds": 0
+  }
+}
