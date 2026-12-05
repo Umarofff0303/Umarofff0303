@@ -10,6 +10,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from generate_animations import (
+    FALLBACK_ACTIVITY,
+    render_activity_pulse,
+    render_animated_header,
+    render_tech_orbit,
+)
 from generate_hero import FALLBACK_TELEMETRY, render_hero_svg
 from generate_widgets import render_banner, render_interactive_wall, render_tictactoe
 from handle_issue import choose_bot_move, process_issue
@@ -106,6 +112,20 @@ class TestProfileGenerators(unittest.TestCase):
         )
         self.assertFalse(handled)
         self.assertEqual(reply, "")
+
+    def test_animated_svgs_valid_and_escaped(self) -> None:
+        activity = copy.deepcopy(FALLBACK_ACTIVITY)
+        activity["recent_commits"] = [("repo<x>", 'fix & <deploy> "test"')]
+        for theme in THEMES:
+            hdr = render_animated_header(theme)
+            validate_svg(hdr)
+            orbit = render_tech_orbit(theme)
+            validate_svg(orbit)
+            self.assertIn("animateTransform", orbit)
+            pulse = render_activity_pulse(theme, activity)
+            validate_svg(pulse)
+            self.assertIn("repo&lt;x&gt;", pulse)
+            self.assertIn("&amp;", pulse)
 
 
 if __name__ == "__main__":

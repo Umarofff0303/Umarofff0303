@@ -27,12 +27,13 @@ jobs:
       - name: Run unit tests
         run: python3 scripts/test_suite.py
 
-      - name: Generate telemetry & widget SVGs
+      - name: Generate telemetry, animations & widget SVGs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_PROFILE_USER: Umarofff0303
         run: |
           python3 scripts/generate_hero.py
+          python3 scripts/generate_animations.py
           python3 scripts/generate_widgets.py
 
       - name: Generate GitHub contribution snake

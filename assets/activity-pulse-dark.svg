@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="30-Day Activity Heartbeat and Recent Commits">
+  <defs>
+    <linearGradient id="pulse-fill-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.02"/>
+    </linearGradient>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes drawWave {
+        from { stroke-dashoffset: 700; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes ping {
+        0% { r: 4; opacity: 1; }
+        100% { r: 12; opacity: 0; }
+      }
+      .wave-stroke {
+        stroke-dasharray: 700;
+        stroke-dashoffset: 700;
+        animation: drawWave 2.4s ease-out forwards;
+      }
+      .ping-ring { animation: ping 2s ease-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="864" height="224" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Left: 30-day Commit Heartbeat Wave -->
+  <rect x="22" y="22" width="430" height="196" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="40" y="46" fill="#3fb950" font-size="10.5" font-weight="700" letter-spacing="0.7">30-DAY CONTRIBUTION HEARTBEAT</text>
+  <text x="434" y="46" fill="#6e7681" font-size="10" text-anchor="end">30d: 41 · Peak: 10/day</text>
+
+  <line x1="40" y1="134" x2="432" y2="134" stroke="#30363d" stroke-dasharray="3 4"/>
+  <line x1="40" y1="180" x2="432" y2="180" stroke="#30363d"/>
+
+  <path d="M 40.0 180.0 C 46.8 180.0, 46.8 180.0, 53.5 180.0 C 60.3 180.0, 60.3 180.0, 67.0 180.0 C 73.8 180.0, 73.8 180.0, 80.6 180.0 C 87.3 180.0, 87.3 180.0, 94.1 180.0 C 100.8 180.0, 100.8 180.0, 107.6 180.0 C 114.3 180.0, 114.3 180.0, 121.1 180.0 C 127.9 180.0, 127.9 180.0, 134.6 180.0 C 141.4 180.0, 141.4 180.0, 148.1 180.0 C 154.9 180.0, 154.9 180.0, 161.7 180.0 C 168.4 180.0, 168.4 180.0, 175.2 180.0 C 181.9 180.0, 181.9 171.8, 188.7 171.8 C 195.4 171.8, 195.4 98.0, 202.2 98.0 C 209.0 98.0, 209.0 114.4, 215.7 114.4 C 222.5 114.4, 222.5 171.8, 229.2 171.8 C 236.0 171.8, 236.0 180.0, 242.8 180.0 C 249.5 180.0, 249.5 180.0, 256.3 180.0 C 263.0 180.0, 263.0 163.6, 269.8 163.6 C 276.6 163.6, 276.6 180.0, 283.3 180.0 C 290.1 180.0, 290.1 180.0, 296.8 180.0 C 303.6 180.0, 303.6 147.2, 310.3 147.2 C 317.1 147.2, 317.1 180.0, 323.9 180.0 C 330.6 180.0, 330.6 163.6, 337.4 163.6 C 344.1 163.6, 344.1 163.6, 350.9 163.6 C 357.7 163.6, 357.7 180.0, 364.4 180.0 C 371.2 180.0, 371.2 180.0, 377.9 180.0 C 384.7 180.0, 384.7 155.4, 391.4 155.4 C 398.2 155.4, 398.2 180.0, 405.0 180.0 C 411.7 180.0, 411.7 163.6, 418.5 163.6 C 425.2 163.6, 425.2 130.8, 432.0 130.8 L 432.0 180.0 L 40.0 180.0 Z" fill="url(#pulse-fill-dark)"/>
+  <path d="M 40.0 180.0 C 46.8 180.0, 46.8 180.0, 53.5 180.0 C 60.3 180.0, 60.3 180.0, 67.0 180.0 C 73.8 180.0, 73.8 180.0, 80.6 180.0 C 87.3 180.0, 87.3 180.0, 94.1 180.0 C 100.8 180.0, 100.8 180.0, 107.6 180.0 C 114.3 180.0, 114.3 180.0, 121.1 180.0 C 127.9 180.0, 127.9 180.0, 134.6 180.0 C 141.4 180.0, 141.4 180.0, 148.1 180.0 C 154.9 180.0, 154.9 180.0, 161.7 180.0 C 168.4 180.0, 168.4 180.0, 175.2 180.0 C 181.9 180.0, 181.9 171.8, 188.7 171.8 C 195.4 171.8, 195.4 98.0, 202.2 98.0 C 209.0 98.0, 209.0 114.4, 215.7 114.4 C 222.5 114.4, 222.5 171.8, 229.2 171.8 C 236.0 171.8, 236.0 180.0, 242.8 180.0 C 249.5 180.0, 249.5 180.0, 256.3 180.0 C 263.0 180.0, 263.0 163.6, 269.8 163.6 C 276.6 163.6, 276.6 180.0, 283.3 180.0 C 290.1 180.0, 290.1 180.0, 296.8 180.0 C 303.6 180.0, 303.6 147.2, 310.3 147.2 C 317.1 147.2, 317.1 180.0, 323.9 180.0 C 330.6 180.0, 330.6 163.6, 337.4 163.6 C 344.1 163.6, 344.1 163.6, 350.9 163.6 C 357.7 163.6, 357.7 180.0, 364.4 180.0 C 371.2 180.0, 371.2 180.0, 377.9 180.0 C 384.7 180.0, 384.7 155.4, 391.4 155.4 C 398.2 155.4, 398.2 180.0, 405.0 180.0 C 411.7 180.0, 411.7 163.6, 418.5 163.6 C 425.2 163.6, 425.2 130.8, 432.0 130.8" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" class="wave-stroke"/>
+  <circle cx="432.0" cy="130.8" r="4" fill="#3fb950" class="ping-ring"/>
+  <circle cx="432.0" cy="130.8" r="4" fill="#3fb950"/>
+
+  <text x="40" y="202" fill="#8b949e" font-size="10">Active days (last 30d): 11/30</text>
+  <text x="434" y="202" fill="#6e7681" font-size="9.5" text-anchor="end">2026-12-05 19:33 UTC+5</text>
+
+  <!-- Right: Recent Push Stream -->
+  <rect x="468" y="22" width="390" height="196" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="488" y="46" fill="#58a6ff" font-size="10.5" font-weight="700" letter-spacing="0.7">RECENT PUSH TELEMETRY</text>
+  <rect x="488" y="74" width="354" height="42" rx="8" fill="#1c2330" stroke="#30363d" stroke-width="1"/><circle cx="504" cy="95" r="4" fill="#3fb950"/><text x="516" y="91" fill="#58a6ff" font-size="11" font-weight="700">Memory</text><text x="516" y="107" fill="#e6edf3" font-size="10.5">Fix Gemini 3 temperature 400 error, k…</text><rect x="488" y="124" width="354" height="42" rx="8" fill="#1c2330" stroke="#30363d" stroke-width="1"/><circle cx="504" cy="145" r="4" fill="#3fb950"/><text x="516" y="141" fill="#58a6ff" font-size="11" font-weight="700">Memory2</text><text x="516" y="157" fill="#e6edf3" font-size="10.5">Fix Gemini API key storage, model fal…</text><rect x="488" y="174" width="354" height="42" rx="8" fill="#1c2330" stroke="#30363d" stroke-width="1"/><circle cx="504" cy="195" r="4" fill="#3fb950"/><text x="516" y="191" fill="#58a6ff" font-size="11" font-weight="700">avto-poisk</text><text x="516" y="207" fill="#e6edf3" font-size="10.5">fix: preserve map pin coordinate accu…</text>
+</svg>

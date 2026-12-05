@@ -1,9 +1,15 @@
 <div align="center">
 
+<a href="https://umarofff0303.github.io" target="_blank">
+  <img alt="Umarov Backend Engineering Studio Artwork" src="./assets/hero-artwork.jpg" width="100%" />
+</a>
+
+<br/>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-hero-light.svg" />
-  <img alt="Umarov Backend Telemetry Terminal" src="./assets/terminal-hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/animated-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/animated-header-light.svg" />
+  <img alt="Umarov Animated Profile Header" src="./assets/animated-header-dark.svg" width="100%" />
 </picture>
 
 <br/>
@@ -15,6 +21,42 @@
     <img alt="Launch Interactive Terminal Portfolio" src="./assets/web-terminal-banner-dark.svg" width="100%" />
   </picture>
 </a>
+
+</div>
+
+---
+
+### Animated Tech Constellation & System Pipeline
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-orbit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-orbit-light.svg" />
+  <img alt="Floating Tech Orbit and Animated Backend Pipeline" src="./assets/tech-orbit-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+### Live Backend Telemetry & 30-Day Activity Heartbeat
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-hero-light.svg" />
+  <img alt="Umarov Backend Telemetry Terminal" src="./assets/terminal-hero-dark.svg" width="100%" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-pulse-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-pulse-light.svg" />
+  <img alt="30-Day Contribution Heartbeat and Recent Commits" src="./assets/activity-pulse-dark.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -54,34 +96,10 @@ Click any action below — it opens a pre-filled GitHub Issue. Hit **Create** (`
 
 ---
 
-### Node Arena — Play Tic-Tac-Toe Against the Minimax Bot
-
-Pick a cell (`A1`–`C3`) below to submit your move (`X`). GitHub Actions runs the Minimax AI (`O`), updates the SVG board, and logs your move:
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tictactoe-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tictactoe-light.svg" />
-  <img alt="Interactive Tic-Tac-Toe Arena" src="./assets/tictactoe-dark.svg" width="100%" />
-</picture>
-
-| Row \ Col | Col 1 | Col 2 | Col 3 |
-| :---: | :---: | :---: | :---: |
-| **A** | [**Play A1**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AA1&labels=game&body=Click+Create+to+play+X+at+A1) | [**Play A2**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AA2&labels=game&body=Click+Create+to+play+X+at+A2) | [**Play A3**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AA3&labels=game&body=Click+Create+to+play+X+at+A3) |
-| **B** | [**Play B1**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AB1&labels=game&body=Click+Create+to+play+X+at+B1) | [**Play B2**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AB2&labels=game&body=Click+Create+to+play+X+at+B2) | [**Play B3**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AB3&labels=game&body=Click+Create+to+play+X+at+B3) |
-| **C** | [**Play C1**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AC1&labels=game&body=Click+Create+to+play+X+at+C1) | [**Play C2**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AC2&labels=game&body=Click+Create+to+play+X+at+C2) | [**Play C3**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AC3&labels=game&body=Click+Create+to+play+X+at+C3) |
-
-[**🔄 Reset / New Game**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=game%3Areset&labels=game&body=Click+Create+to+reset+the+Tic-Tac-Toe+board)
-
-</div>
-
----
-
-### Interactive Project & Architecture Inspector
+### Interactive Project Explorer & Mini-Arena
 
 <details>
-<summary><strong>▸ Click to inspect Featured Projects &amp; AvtoPoisk System Architecture</strong></summary>
+<summary><strong>▸ Click to inspect Featured Projects &amp; AvtoPoisk System Architecture (Mermaid)</strong></summary>
 
 <br/>
 
@@ -106,19 +124,45 @@ flowchart LR
 </details>
 
 <details>
+<summary><strong>▸ Click to play Node Arena — Tic-Tac-Toe vs Minimax AI (Issue-Ops)</strong></summary>
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tictactoe-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tictactoe-light.svg" />
+  <img alt="Interactive Tic-Tac-Toe Arena" src="./assets/tictactoe-dark.svg" width="100%" />
+</picture>
+
+| Row \ Col | Col 1 | Col 2 | Col 3 |
+| :---: | :---: | :---: | :---: |
+| **A** | [**Play A1**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AA1&labels=game&body=Click+Create+to+play+X+at+A1) | [**Play A2**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AA2&labels=game&body=Click+Create+to+play+X+at+A2) | [**Play A3**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AA3&labels=game&body=Click+Create+to+play+X+at+A3) |
+| **B** | [**Play B1**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AB1&labels=game&body=Click+Create+to+play+X+at+B1) | [**Play B2**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AB2&labels=game&body=Click+Create+to+play+X+at+B2) | [**Play B3**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AB3&labels=game&body=Click+Create+to+play+X+at+B3) |
+| **C** | [**Play C1**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AC1&labels=game&body=Click+Create+to+play+X+at+C1) | [**Play C2**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AC2&labels=game&body=Click+Create+to+play+X+at+C2) | [**Play C3**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=move%3AC3&labels=game&body=Click+Create+to+play+X+at+C3) |
+
+[**🔄 Reset / New Game**](https://github.com/Umarofff0303/Umarofff0303/issues/new?title=game%3Areset&labels=game&body=Click+Create+to+reset+the+Tic-Tac-Toe+board)
+
+</div>
+
+</details>
+
+<details>
 <summary><strong>▸ Click to inspect How This Profile Automates Everything (Zero External Stats Cards)</strong></summary>
 
 <br/>
 
-1. **Custom SVG Telemetry (`scripts/generate_hero.py`)** queries GitHub REST & GraphQL APIs for real contributions, public project count, and byte-level language distribution, plus probes `https://13.239.85.220.nip.io/` live for HTTP status and latency.
-2. **Issue-Ops Processor (`scripts/handle_issue.py`)** handles reactions, guestbook entries, and Minimax Tic-Tac-Toe moves safely via GitHub Actions `env` variables (no shell interpolation), XML-escapes all SVG text, and auto-closes processed issues.
-3. **Interactive Web Shell (`Umarofff0303.github.io`)** provides a full JavaScript terminal & GitHub API playground at [umarofff0303.github.io](https://umarofff0303.github.io).
+1. **Custom Animated SVGs (`scripts/generate_animations.py`)**: pure CSS + SMIL vector animations (self-drawing header circuit, counter-rotating 2-ring tech orbit, animated system topology flow, and 30-day commit heartbeat wave + recent push stream).
+2. **Live Telemetry (`scripts/generate_hero.py`)**: queries GitHub REST & GraphQL APIs and probes `https://13.239.85.220.nip.io/` live for HTTP status and latency.
+3. **Issue-Ops Engine (`scripts/handle_issue.py`)**: processes reactions, guestbook pings, and Minimax moves safely via environment variables, XML-escapes output, updates SVGs, and auto-closes issues.
+4. **Interactive Web Terminal (`Umarofff0303.github.io`)**: full JavaScript command shell, API playground, and Snake mini-game at [umarofff0303.github.io](https://umarofff0303.github.io).
 
 </details>
 
 ---
 
-### Contribution Activity
+### Contribution Snake
 
 <div align="center">
 
