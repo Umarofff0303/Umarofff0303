@@ -84,6 +84,7 @@ LANG_COLORS = {
     "Kotlin": "#a97bff",
     "HTML": "#e34c26",
     "Python": "#3572a5",
+    "Jupyter Notebook": "#da5b0b",
 }
 
 

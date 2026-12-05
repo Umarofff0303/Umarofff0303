@@ -225,13 +225,13 @@ def render_hero_svg(theme: Theme, data: dict[str, Any]) -> str:
   <rect x="168" y="70" width="7" height="14" rx="1" fill="{theme.accent}" class="cursor"/>
 
   <text x="24" y="108" fill="{theme.text_muted}" font-size="11.5">role     :</text>
-  <text x="104" y="108" fill="{theme.text}" font-size="11.5" font-weight="600">Backend &amp; Full-Stack Engineer</text>
+  <text x="104" y="108" fill="{theme.text}" font-size="11.5" font-weight="600">Backend &amp; Odoo Dev · AI Agents / ML Track</text>
 
   <text x="24" y="130" fill="{theme.text_muted}" font-size="11.5">base     :</text>
   <text x="104" y="130" fill="{theme.text}" font-size="11.5">PDP University · Tashkent, Uzbekistan</text>
 
   <text x="24" y="152" fill="{theme.text_muted}" font-size="11.5">focus    :</text>
-  <text x="104" y="152" fill="{theme.accent}" font-size="11.5">REST APIs · Distributed Data · Telegram Bots · Mobile</text>
+  <text x="104" y="152" fill="{theme.accent}" font-size="11.5">APIs · Odoo · Bots · LLM Agents · ML/AI</text>
 
   <text x="24" y="174" fill="{theme.text_muted}" font-size="11.5">prod     :</text>
   <text x="104" y="174" fill="{endpoint_color}" font-size="11.5" font-weight="600">{xml_escape(endpoint_str)}</text>
@@ -242,13 +242,13 @@ def render_hero_svg(theme: Theme, data: dict[str, Any]) -> str:
   <text x="40" y="212" fill="{theme.text}" font-size="12.5" font-weight="600">ls -la ./core-stack</text>
 
   <text x="24" y="236" fill="{theme.text_muted}" font-size="11.5">backend  :</text>
-  <text x="104" y="236" fill="{theme.text}" font-size="11.5">TypeScript · Node.js · Express · Next.js · Prisma</text>
+  <text x="104" y="236" fill="{theme.text}" font-size="11.5">TS · Node.js · Python / Odoo · Next.js · Prisma</text>
 
   <text x="24" y="258" fill="{theme.text_muted}" font-size="11.5">data/ops :</text>
   <text x="104" y="258" fill="{theme.text}" font-size="11.5">PostgreSQL · MongoDB · Redis · Meilisearch · Docker</text>
 
-  <text x="24" y="280" fill="{theme.text_muted}" font-size="11.5">clients  :</text>
-  <text x="104" y="280" fill="{theme.text}" font-size="11.5">React · Telegraf / Grammy · Flutter / Dart · SQLite</text>
+  <text x="24" y="280" fill="{theme.text_muted}" font-size="11.5">ai/apps  :</text>
+  <text x="104" y="280" fill="{theme.text}" font-size="11.5">LLM Agents · Telegram Bots · React · Flutter (basics)</text>
 
   <line x1="24" y1="296" x2="500" y2="296" stroke="{theme.border}" stroke-dasharray="4 4"/>
 

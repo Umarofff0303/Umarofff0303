@@ -57,11 +57,11 @@
   <circle cx="58" cy="40" r="3" fill="#3fb950" class="beacon"/>
 
   <!-- Title & cycling animated taglines -->
-  <text x="108" y="51" class="sans" font-size="25" font-weight="800" fill="url(#hdr-grad-dark)">UMAROV · BACKEND ARCHITECT</text>
+  <text x="108" y="51" class="sans" font-size="25" font-weight="800" fill="url(#hdr-grad-dark)">UMAROV · BACKEND &amp; ODOO DEV</text>
 
-  <text x="108" y="79" class="mono sub1" font-size="12.5" fill="#e6edf3">&gt; Engineering TypeScript, Next.js 15 &amp; PostgreSQL backends</text>
-  <text x="108" y="79" class="mono sub2" font-size="12.5" fill="#3fb950">&gt; Building Telegram Mini Apps, Grammy/Telegraf bots &amp; Flutter</text>
-  <text x="108" y="79" class="mono sub3" font-size="12.5" fill="#58a6ff">&gt; Shipping production APIs @ PDP University · Tashkent, UZ</text>
+  <text x="108" y="79" class="mono sub1" font-size="12.5" fill="#e6edf3">&gt; Backend APIs, Odoo ERP, TypeScript &amp; PostgreSQL</text>
+  <text x="108" y="79" class="mono sub2" font-size="12.5" fill="#3fb950">&gt; Building with LLMs, AI Agents, Telegram Bots &amp; Flutter</text>
+  <text x="108" y="79" class="mono sub3" font-size="12.5" fill="#58a6ff">&gt; Aspiring ML &amp; AI Engineer @ PDP University · Tashkent</text>
 
   <!-- Right Audio-Wave / Telemetry Badge -->
   <rect x="732" y="24" width="122" height="62" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>

@@ -202,11 +202,11 @@ def render_animated_header(theme: Theme) -> str:
   <circle cx="58" cy="40" r="3" fill="{theme.green}" class="beacon"/>
 
   <!-- Title & cycling animated taglines -->
-  <text x="108" y="51" class="sans" font-size="25" font-weight="800" fill="url(#hdr-grad-{theme.name})">UMAROV · BACKEND ARCHITECT</text>
+  <text x="108" y="51" class="sans" font-size="25" font-weight="800" fill="url(#hdr-grad-{theme.name})">UMAROV · BACKEND &amp; ODOO DEV</text>
 
-  <text x="108" y="79" class="mono sub1" font-size="12.5" fill="{theme.text}">&gt; Engineering TypeScript, Next.js 15 &amp; PostgreSQL backends</text>
-  <text x="108" y="79" class="mono sub2" font-size="12.5" fill="{theme.green}">&gt; Building Telegram Mini Apps, Grammy/Telegraf bots &amp; Flutter</text>
-  <text x="108" y="79" class="mono sub3" font-size="12.5" fill="{theme.accent}">&gt; Shipping production APIs @ PDP University · Tashkent, UZ</text>
+  <text x="108" y="79" class="mono sub1" font-size="12.5" fill="{theme.text}">&gt; Backend APIs, Odoo ERP, TypeScript &amp; PostgreSQL</text>
+  <text x="108" y="79" class="mono sub2" font-size="12.5" fill="{theme.green}">&gt; Building with LLMs, AI Agents, Telegram Bots &amp; Flutter</text>
+  <text x="108" y="79" class="mono sub3" font-size="12.5" fill="{theme.accent}">&gt; Aspiring ML &amp; AI Engineer @ PDP University · Tashkent</text>
 
   <!-- Right Audio-Wave / Telemetry Badge -->
   <rect x="732" y="24" width="122" height="62" rx="10" fill="{theme.panel_bg}" stroke="{theme.border}" stroke-width="1"/>
@@ -255,17 +255,17 @@ def render_tech_orbit(theme: Theme) -> str:
     """Render floating tech constellation + animated backend pipeline SVG."""
     inner_nodes = [
         ("TS", "#3178c6"),
-        ("Node.js", theme.green),
+        ("Odoo", "#875a7b"),
         ("PgSQL", "#336790"),
         ("Docker", "#2496ed"),
     ]
     outer_nodes = [
         ("Next.js", theme.accent),
+        ("LLM / AI", theme.purple),
         ("Redis", "#dc382d"),
-        ("Meili", theme.pink),
-        ("Grammy", theme.purple),
+        ("Grammy", theme.green),
         ("Flutter", "#00b4ab"),
-        ("Mongo", theme.green),
+        ("Python", "#3572a5"),
     ]
 
     inner_orbit = _orbit_nodes_svg(210, 168, 62, inner_nodes, 26, False, theme)
