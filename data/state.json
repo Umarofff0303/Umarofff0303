@@ -15,11 +15,11 @@
   "total_pings": 1,
   "game": {
     "board": [
+      "X",
       "",
       "",
       "",
-      "",
-      "",
+      "O",
       "",
       "",
       "",
@@ -28,7 +28,7 @@
     "status": "active",
     "winner": null,
     "win_line": [],
-    "last_move": "Waiting for first visitor move (X)",
+    "last_move": "@Umarofff0303->A1, Bot->B2",
     "scores": {
       "visitors": 0,
       "draws": 0,
