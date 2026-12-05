@@ -24,9 +24,23 @@ from themes import DARK_THEME, LIGHT_THEME, THEMES, validate_svg
 
 class TestProfileGenerators(unittest.TestCase):
     def setUp(self) -> None:
-        self.base_state = json.loads(
-            (Path(__file__).resolve().parent.parent / "data" / "state.json").read_text(encoding="utf-8")
-        )
+        self.base_state = {
+            "reactions": {"boost": 1, "fire": 1, "backend": 1},
+            "last_reactor": "Umarofff0303",
+            "guestbook": [
+                {"user": "Umarofff0303", "date": "2026-12-05", "message": "Terminal online."}
+            ],
+            "total_pings": 1,
+            "game": {
+                "board": ["", "", "", "", "", "", "", "", ""],
+                "status": "active",
+                "winner": None,
+                "win_line": [],
+                "last_move": "Waiting",
+                "scores": {"visitors": 0, "draws": 0, "bot": 0},
+                "rounds": 0,
+            },
+        }
 
     def test_hero_svg_valid_and_escapes_special_chars(self) -> None:
         payload = copy.deepcopy(FALLBACK_TELEMETRY)
