@@ -39,7 +39,7 @@
   <circle cx="432.0" cy="98.0" r="4" fill="#1a7f37"/>
 
   <text x="40" y="202" fill="#59636e" font-size="10">Active days (last 30d): 12/30</text>
-  <text x="434" y="202" fill="#8c959f" font-size="9.5" text-anchor="end">2026-12-06 19:44 UTC+5</text>
+  <text x="434" y="202" fill="#8c959f" font-size="9.5" text-anchor="end">2026-12-07 04:40 UTC+5</text>
 
   <!-- Right: Recent Push Stream -->
   <rect x="468" y="22" width="390" height="196" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
