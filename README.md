@@ -105,11 +105,12 @@ Click any action below — it opens a pre-filled GitHub Issue. Hit **Create** (`
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**avto-poisk**](https://github.com/Umarofff0303/avto-poisk) | Auto-parts marketplace + TMA | Next.js 15, TypeScript, Prisma, PostgreSQL, Redis, Meilisearch, Grammy, Docker | Hybrid Web + Telegram Mini App + Bot, S3 uploads, live at [13.239.85.220.nip.io](https://13.239.85.220.nip.io/) |
-| [**turon**](https://github.com/Umarofff0303/turon) | Telegram Mini Food App | Express, MongoDB, Mongoose, Telegraf, React, Vite, Zustand, Leaflet | Full-stack REST API, Telegram order bot + admin flow, Mini App UI |
+| [**avto-poisk**](https://github.com/Umarofff0303/avto-poisk) | Auto-parts marketplace + TMA | Next.js 15, TypeScript, Prisma, PostgreSQL, Redis, Meilisearch, Grammy, Gemini 2.5 Flash, Docker | Hybrid Web + Telegram Mini App + Bot, CBU dual-currency, S3 uploads, live at [13.239.85.220.nip.io](https://13.239.85.220.nip.io/) |
+| [**turon**](https://github.com/Umarofff0303/turon) | Telegram Mini Food App | Express, MongoDB, Mongoose, Zod, Telegraf, React, Vite, Zustand, Leaflet | Full-stack REST API, Telegram order bot + admin flow, Mini App UI |
 | [**Memory2**](https://github.com/Umarofff0303/Memory2) | Offline-first Study App | Flutter, Dart, SQLite (`sqflite`), Secure Storage, Gemini AI | Offline flashcards/learn/test/match + optional Gemini AI memory helper |
-| [**City--Fix-**](https://github.com/Umarofff0303/City--Fix-) | Civic issue reporting | React 19, TypeScript, Vite, Firebase, Express, Gemini | Camera + geolocation civic hazard reporting platform |
-| [**Medbrain**](https://github.com/Umarofff0303/Medbrain) | Medical testing platform | JavaScript, Node/Express backend, Frontend | Full-stack medical assessment platform |
+| [**Memory**](https://github.com/Umarofff0303/Memory) | Vocab & Speech Learning App | Flutter, Dart, SQLite (`sqflite`), `flutter_tts`, `record`, Gemini Live | Vocabulary, reading texts, TTS/audio practice, mini-games & Gemini Live chat |
+| [**City--Fix-**](https://github.com/Umarofff0303/City--Fix-) | AI Civic Issue Reporting | React 19, TypeScript, Vite, Firebase Auth & Firestore, Groq Vision (`Llama 4 Scout`) | Photo + GPS civic hazard reporting with automatic Vision AI triage |
+| [**Medbrain**](https://github.com/Umarofff0303/Medbrain) | Medical Testing Platform | React, Vite, Node.js, Express, Supabase (PostgreSQL) | Timed student exams, auto-grading & admin faculty/topic test CRUD |
 
 ```mermaid
 flowchart LR
@@ -156,7 +157,7 @@ flowchart LR
 1. **Custom Animated SVGs (`scripts/generate_animations.py`)**: pure CSS + SMIL vector animations (self-drawing header circuit, counter-rotating 2-ring tech orbit, animated system topology flow, and 30-day commit heartbeat wave + recent push stream).
 2. **Live Telemetry (`scripts/generate_hero.py`)**: queries GitHub REST & GraphQL APIs and probes `https://13.239.85.220.nip.io/` live for HTTP status and latency.
 3. **Issue-Ops Engine (`scripts/handle_issue.py`)**: processes reactions, guestbook pings, and Minimax moves safely via environment variables, XML-escapes output, updates SVGs, and auto-closes issues.
-4. **Interactive Web Terminal (`Umarofff0303.github.io`)**: full JavaScript command shell, API playground, and Snake mini-game at [umarofff0303.github.io](https://umarofff0303.github.io).
+4. **Interactive Web Terminal (`Umarofff0303.github.io`)**: full JavaScript command shell (`cv`, `ai`, `projects`, `arch`, `contact`, `curl`, `snake`) and live GitHub API playground at [umarofff0303.github.io](https://umarofff0303.github.io).
 
 </details>
 
